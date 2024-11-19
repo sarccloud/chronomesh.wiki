@@ -3,7 +3,9 @@ First release has a circuit breaker. A cache is the next component on the projec
 
 Issues are labeled by estimated size. One Medium sized issued per release. One milestone per release.
 
-Utilizar Spring Doc, Spring Test e componentes do Spring Cloud;
+List Spring Cloud components.
+
+Use Spring Doc or Spring Doc Test.
 
 Component and class diagrams using .puml files are available for the first release, a proxy service.
 
