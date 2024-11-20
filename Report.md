@@ -5,7 +5,7 @@ Issues are labeled by estimated size. One Medium sized issued per release. One m
 
 List Spring Cloud components.
 
-Use Spring Doc or Spring Doc Test.
+Spring Doc is configured with a static page pointing to Swagger UI and to the actuator.
 
 Component and class diagrams using .puml files are available for the first release, a proxy service.
 
